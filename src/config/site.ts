@@ -6,9 +6,9 @@ export const siteConfig = {
   // ---- PLACEHOLDERS: replace these before you go live ----
   name: "CareBridge India",
   tagline: "Medical travel facilitator",
-  email: "hello@carebridgeindia.example", // replace with your real inbox
-  phone: "+91 00000 00000", // replace with your real phone number
-  whatsapp: "910000000000", // digits only, country code first, no "+" or spaces
+  email: "jagdishiitp@gmail.com", // replace with your real inbox
+  phone: "+91 7070366148", // replace with your real phone number
+  whatsapp: "917070366148", // digits only, country code first, no "+" or spaces
 
   // ---- General info ----
   hours: "Mon–Sat, 9:00 am – 7:00 pm IST",
